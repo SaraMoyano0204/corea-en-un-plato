@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conoce la gastronomía coreana, sus platos tradicionales, comida callejera y restaurantes destacados en Corea del Sur.">
+    <title>Corea en un Plato</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="encabezado-sitio">
+        <nav class="barra-navegacion" aria-label="Navegación principal">
+            <span class="nombre-sitio">Corea en un Plato</span>
+            
+            <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir o cerrar el menú">
+            <label for="menu-toggle" class="menu-boton">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <ul class="lista-navegacion">
+                <li><a href="#inicio" aria-current="page">Inicio</a></li>
+                <li><a href="#explora-corea">Explora Corea</a></li>
+                <li><a href="#platos-tipicos">Platos Típicos</a></li>
+                <li><a href="#">Comida Callejera</a></li>
+                <li><a href="#">Top Restaurantes</a></li>
+                <li class="selector-idioma">
+                    <button type="button" class="idioma-boton" id="idioma-boton" aria-label="Cambiar idioma" aria-expanded="false" aria-controls="idioma-menu">🌐︎▾</button>
+                    <ul class="idioma-menu" id="idioma-menu">
+                        <li><a href="index.html" lang="es" aria-current="true">Español</a></li>
+                        <li><a href="index-en.html" lang="en">English</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1 class="visualmente-oculto">Página de inicio</h1>
+
+        <section id="inicio" aria-labelledby="titulo-inicio">
+            <h2 id="titulo-inicio" class="visualmente-oculto">Página de inicio</h2>
+        
+            <div class="carrusel" aria-label="Banners de nuevos platos">
+                <ul class="carrusel-slides">
+                    <li class="carrusel-slide">
+                        <img src="images/bibimbap.webp" alt="Bibimbap servido en un tazón de piedra con vegetales, huevo y arroz">
+                    </li>
+                    <li class="carrusel-slide">
+                        <img src="images/kimchi.webp" alt="Kimchi tradicional coreano en un plato blanco">
+                    </li>
+                    <li class="carrusel-slide">
+                        <img src="images/tteokbokki.webp" alt="Tteokbokki, pastel de arroz coreano en salsa picante">
+                    </li>
+                </ul>
+ 
+            
+            
+                <button type="button" class="carrusel-flecha carrusel-flecha-anterior" aria-label="Imagen anterior">&larr;</button>
+                <button type="button" class="carrusel-flecha carrusel-flecha-siguiente" aria-label="Imagen siguiente">&rarr;</button>
+            
+            
+            
+            </div>
+ 
+            <div class="introduccion">
+                <div class="saludo">
+                    <p class="saludo-coreano" id="saludo-coreano"></p>
+                    <p class="saludo-texto" id="saludo-texto"></p>
+                </div>
+                <p>Explora los sabores, tradiciones y platos que hacen de la gastronomía coreana una experiencia única.</p>
+            </div>
+ 
+            <div class="quienes-somos">
+                <div class="quienes-somos-texto">
+                    <h3>Quiénes <br class="salto-titulo">somos</h3>
+                    <p>Somos una guía gastronómica creada para acompañar a los viajeros en el descubrimiento de los platos tradicionales y la comida callejera más popular de Corea del Sur.</p>
+                </div>
+                <div class="quienes-somos-imagen">
+                    <img src="images/gastronomia-coreana.webp" alt="Imagen de referencia de platos coreanos">
+                </div>
+            </div>
+ 
+            <div class="gastronomia-coreana">
+                <div class="gastronomia-imagen">
+                    <img src="images/comida-coreana.webp" alt="Imagen de referencia de la gastronomía coreana">
+                </div>
+                <div class="gastronomia-texto">
+                    <h3>Conoce la <br class="salto-titulo">gastronomía coreana</h3>
+                    <p>La gastronomía coreana se caracteriza por sus sabores intensos, ingredientes frescos y preparaciones tradicionales. El arroz, los vegetales, las carnes y los alimentos fermentados son protagonistas de muchos de sus platos. Desde recetas tradicionales hasta comida callejera, cada sabor refleja parte de la cultura de Corea del Sur.</p>
+                </div>
+            </div>
+ 
+            <div class="por-donde-comenzar">
+                <h3>Por dónde comenzar</h3>
+                <div class="botones-explorar">
+                    <button type="button">Explora Corea</button>
+                    <button type="button">Platos Típicos</button>
+                    <button type="button">Comida Callejera</button>
+                </div>
+            </div>
+ 
+            <div class="contacto">
+                <h3>Contáctenos</h3>
+                <div class="contacto-contenido">
+                    <form id="formulario-contacto" class="contacto-formulario">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre">
+ 
+                        <label for="correo">Correo</label>
+                        <input type="email" id="correo" name="correo">
+ 
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="5"></textarea>
+                    </form>
+ 
+                    <div class="contacto-imagen">
+                        <div class="contacto-imagen-marco">
+                            <img src="images/plato.webp" alt="Imagen de referencia de contacto">
+                        </div>
+                        <button type="submit" form="formulario-contacto" class="boton-enviar">Enviar</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="explora-corea" aria-labelledby="titulo-explora-corea">
+            <h2 id="titulo-explora-corea">Explora Corea</h2>
+            <p class="explora-subtitulo">¿Qué región de Corea del Sur deseas visitar hoy?</p>
+ 
+            <div class="explora-contenido">
+                <div class="explora-mapa">
+                    <iframe
+                        title="Mapa de Corea del Sur"
+                        src="https://maps.google.com/maps?q=Corea%20del%20Sur&z=7&output=embed"
+                        loading="lazy"
+                    ></iframe>
+                </div>
+ 
+                <div class="explora-regiones">
+                    <div class="region">
+                        <h3>Seúl</h3>
+                        <ul>
+                            <li>Bibimbap</li>
+                            <li>Tteokbokki</li>
+                            <li>Sundae</li>
+                        </ul>
+                    </div>
+                    <div class="region">
+                        <h3>Busan</h3>
+                        <ul>
+                            <li>Milmyeon</li>
+                            <li>Dwaeji gukbap</li>
+                            <li>Ssiat hotteok</li>
+                        </ul>
+                    </div>
+                    <div class="region">
+                        <h3>Gyeonggi-do</h3>
+                        <ul>
+                            <li>Suwon galbi</li>
+                            <li>Pajeon</li>
+                            <li>Kalguksu</li>
+                        </ul>
+                    </div>
+                    <div class="region">
+                        <h3>Gangwon-do</h3>
+                        <ul>
+                            <li>Chodang sundubu</li>
+                            <li>Makguksu</li>
+                            <li>Gamja-jeon</li>
+                        </ul>
+                    </div>
+                    <div class="region">
+                        <h3>Jeonbuk</h3>
+                        <ul>
+                            <li>Bibimbap de Jeonju</li>
+                            <li>Kongnamul gukbap</li>
+                            <li>Moju</li>
+                        </ul>
+                    </div>
+                    <div class="region">
+                        <h3>Gyeongbuk</h3>
+                        <ul>
+                            <li>Andong jjimdak</li>
+                            <li>Guksi</li>
+                            <li>Heotjesatbap</li>
+                        </ul>
+                    </div>
+                    <div class="region">
+                        <h3>Gyeongnam</h3>
+                        <ul>
+                            <li>Chungmu gimbap</li>
+                            <li>Bibim naengmyeon</li>
+                            <li>Aguk-jjim</li>
+                        </ul>
+                    </div>
+                    <div class="region">
+                        <h3>Jeju</h3>
+                        <ul>
+                            <li>Heukdwaeji</li>
+                            <li>Jeju bingtteok</li>
+                            <li>Galchi-jorim</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="platos-tipicos" aria-labelledby="titulo-platos-tipicos">
+            <h2 id="titulo-platos-tipicos">Platos Típicos</h2>
+            <p class="platos-subtitulo">Encuentra los principales platos típicos de Corea aquí</p>
+
+            <div class="lista-platos">
+                <article class="plato">
+                    <div class="plato-encabezado">
+                        <img src="images/kimchi.webp" alt="Kimchi tradicional coreano en un plato">
+                        <h3>Kimchi<br>(Vegetales fermentados)</h3>
+                    </div>
+                    <div class="plato-detalle">
+                        <p>Es un plato fermentado hecho principalmente de col napa y rábano, sazonado con ajo, jengibre, cebollín y gochugaru (chile en polvo coreano). Acompaña casi todas las comidas coreanas.</p>
+                        <ul>
+                            <li>Nivel de picante: Medio–alto</li>
+                            <li>Cómo se come: Como acompañamiento</li>
+                            <li>Ingredientes: Col napa, rábano, ajo, gochugaru</li>
+                            <li>Tipo: Fermentado</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="plato">
+                    <div class="plato-encabezado">
+                        <img src="images/bibimbap.webp" alt="Bibimbap servido en un tazón con vegetales, huevo y arroz">
+                        <h3>Bibimbap<br>(Arroz mixto)</h3>
+                    </div>
+                    <div class="plato-detalle">
+                        <p>Es uno de los platos coreanos más reconocidos. Consiste en arroz acompañado de diferentes vegetales, carne y huevo, normalmente con gochujang para aportar sabor y picante. Una característica importante es que los ingredientes se mezclan antes de comer.</p>
+                        <ul>
+                            <li>Nivel de picante: Suave–medio</li>
+                            <li>Cómo se come: Mezclando todos los ingredientes</li>
+                            <li>Ingredientes: Arroz, vegetales, huevo, carne y gochujang</li>
+                            <li>Tipo: Plato tradicional</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="plato">
+                    <div class="plato-encabezado">
+                        <img src="images/bulgogi.webp" alt="Bulgogi, carne de res marinada a la parrilla">
+                        <h3>Bulgogi<br>(Carne asada marinada)</h3>
+                    </div>
+                    <div class="plato-detalle">
+                        <p>Es carne de res marinada en una mezcla de salsa de soya, azúcar, ajo y aceite de sésamo, luego asada a la parrilla o salteada. Su sabor es dulce y salado, muy popular tanto en Corea como fuera de ella.</p>
+                        <ul>
+                            <li>Nivel de picante: Ninguno</li>
+                            <li>Cómo se come: A la parrilla, con arroz</li>
+                            <li>Ingredientes: Res, salsa de soya, ajo, sésamo</li>
+                            <li>Tipo: Asado marinado</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    </main>
+    <footer class="pie-pagina">
+        <div class="pie-contenido">
+            <nav class="pie-enlaces" aria-label="Enlaces del pie de página">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#explora-corea">Explora Corea</a></li>
+                    <li><a href="#platos-tipicos">Platos Típicos</a></li>
+                    <li><a href="#">Comida Callejera</a></li>
+                    <li><a href="#">Top Restaurantes</a></li>
+                </ul>
+            </nav>
+            <div class="pie-legal">
+                <p class="pie-titulo">Redes sociales</p>
+                <ul>
+                    <li><a href="#">Política de Privacidad</a></li>
+                    <li><a href="#">Términos y Condiciones</a></li>
+                </ul>
+            </div>
+            <p class="pie-nombre">Corea en un Plato</p>
+        </div>
+    </footer>
+    <script src="js/carrusel.js"></script>
+    <script src="js/idioma.js"></script>
+    <script src="js/saludo.js"></script>
+</body>
+</html>

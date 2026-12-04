@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover Korean cuisine, its traditional dishes, street food, and top restaurants in South Korea.">
+    <title>Korea on a Plate</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="encabezado-sitio">
+        <nav class="barra-navegacion" aria-label="Main navigation">
+            <span class="nombre-sitio">Korea on a Plate</span>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Open or close the menu">
+            <label for="menu-toggle" class="menu-boton">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <ul class="lista-navegacion">
+                <li><a href="#inicio" aria-current="page">Home</a></li>
+                <li><a href="#explora-corea">Explore Korea</a></li>
+                <li><a href="#platos-tipicos">Typical Dishes</a></li>
+                <li><a href="#">Street Food</a></li>
+                <li><a href="#">Top Restaurants</a></li>
+                <li class="selector-idioma">
+                    <button type="button" class="idioma-boton" id="idioma-boton" aria-label="Change language" aria-expanded="false" aria-controls="idioma-menu">🌐︎▾</button>
+                    <ul class="idioma-menu" id="idioma-menu">
+                        <li><a href="index.html" lang="es">Español</a></li>
+                        <li><a href="index-en.html" lang="en" aria-current="true">English</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1 class="visualmente-oculto">Home page</h1>
+
+        <section id="inicio" aria-labelledby="titulo-inicio">
+            <h2 id="titulo-inicio" class="visualmente-oculto">Home page</h2>
+
+            <div class="carrusel" aria-label="Banners of new dishes">
+                <ul class="carrusel-slides">
+                    <li class="carrusel-slide">
+                        <img src="images/bibimbap.webp" alt="Bibimbap served in a stone bowl with vegetables, egg and rice">
+                    </li>
+                    <li class="carrusel-slide">
+                        <img src="images/kimchi.webp" alt="Traditional Korean kimchi on a white plate">
+                    </li>
+                    <li class="carrusel-slide">
+                        <img src="images/tteokbokki.webp" alt="Tteokbokki, Korean rice cakes in spicy sauce">
+                    </li>
+                </ul>
+
+                <button type="button" class="carrusel-flecha carrusel-flecha-anterior" aria-label="Previous image">&larr;</button>
+                <button type="button" class="carrusel-flecha carrusel-flecha-siguiente" aria-label="Next image">&rarr;</button>
+            </div>
+
+            <div class="introduccion">
+                <div class="saludo">
+                    <p class="saludo-coreano" id="saludo-coreano"></p>
+                    <p class="saludo-texto" id="saludo-texto"></p>
+                </div>
+                <p>Explore the flavors, traditions and dishes that make Korean cuisine a unique experience.</p>
+            </div>
+
+            <div class="quienes-somos">
+                <div class="quienes-somos-texto">
+                    <h3>Who <br class="salto-titulo">we are</h3>
+                    <p>We are a food guide created to accompany travelers in discovering the traditional dishes and most popular street food of South Korea.</p>
+                </div>
+                <div class="quienes-somos-imagen">
+                    <img src="images/gastronomia-coreana.webp" alt="Reference image of Korean dishes">
+                </div>
+            </div>
+
+            <div class="gastronomia-coreana">
+                <div class="gastronomia-imagen">
+                    <img src="images/comida-coreana.webp" alt="Reference image of Korean cuisine">
+                </div>
+                <div class="gastronomia-texto">
+                    <h3>Discover <br class="salto-titulo">Korean cuisine</h3>
+                    <p>Korean cuisine is characterized by its intense flavors, fresh ingredients and traditional preparations. Rice, vegetables, meats and fermented foods are the stars of many of its dishes. From traditional recipes to street food, every flavor reflects part of South Korea's culture.</p>
+                </div>
+            </div>
+
+            <div class="por-donde-comenzar">
+                <h3>Where to start</h3>
+                <div class="botones-explorar">
+                    <button type="button">Explore Korea</button>
+                    <button type="button">Typical Dishes</button>
+                    <button type="button">Street Food</button>
+                </div>
+            </div>
+
+            <div class="contacto">
+                <h3>Contact us</h3>
+                <div class="contacto-contenido">
+                    <form id="formulario-contacto" class="contacto-formulario">
+                        <label for="nombre">Name</label>
+                        <input type="text" id="nombre" name="nombre">
+
+                        <label for="correo">Email</label>
+                        <input type="email" id="correo" name="correo">
+
+                        <label for="mensaje">Message</label>
+                        <textarea id="mensaje" name="mensaje" rows="5"></textarea>
+                    </form>
+
+                    <div class="contacto-imagen">
+                        <div class="contacto-imagen-marco">
+                            <img src="images/plato.webp" alt="Reference image for contact">
+                        </div>
+                        <button type="submit" form="formulario-contacto" class="boton-enviar">Send</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="explora-corea" aria-labelledby="titulo-explora-corea">
+            <h2 id="titulo-explora-corea">Explore Korea</h2>
+            <p class="explora-subtitulo">Which region of South Korea do you want to visit today?</p>
+
+            <div class="explora-contenido">
+                <div class="explora-mapa">
+                    <iframe
+                        title="Map of South Korea"
+                        src="https://maps.google.com/maps?q=South%20Korea&z=7&output=embed"
+                        loading="lazy"
+                    ></iframe>
+                </div>
+
+                <div class="explora-regiones">
+                    <div class="region">
+                        <h3>Seoul</h3>
+                        <ul>
+                            <li>Bibimbap</li>
+                            <li>Tteokbokki</li>
+                            <li>Sundae</li>
+                        </ul>
+                    </div>
+                    <div class="region">
+                        <h3>Busan</h3>
+                        <ul>
+                            <li>Milmyeon</li>
+                            <li>Dwaeji gukbap</li>
+                            <li>Ssiat hotteok</li>
+                        </ul>
+                    </div>
+                    <div class="region">
+                        <h3>Gyeonggi-do</h3>
+                        <ul>
+                            <li>Suwon galbi</li>
+                            <li>Pajeon</li>
+                            <li>Kalguksu</li>
+                        </ul>
+                    </div>
+                    <div class="region">
+                        <h3>Gangwon-do</h3>
+                        <ul>
+                            <li>Chodang sundubu</li>
+                            <li>Makguksu</li>
+                            <li>Gamja-jeon</li>
+                        </ul>
+                    </div>
+                    <div class="region">
+                        <h3>Jeonbuk</h3>
+                        <ul>
+                            <li>Jeonju bibimbap</li>
+                            <li>Kongnamul gukbap</li>
+                            <li>Moju</li>
+                        </ul>
+                    </div>
+                    <div class="region">
+                        <h3>Gyeongbuk</h3>
+                        <ul>
+                            <li>Andong jjimdak</li>
+                            <li>Guksi</li>
+                            <li>Heotjesatbap</li>
+                        </ul>
+                    </div>
+                    <div class="region">
+                        <h3>Gyeongnam</h3>
+                        <ul>
+                            <li>Chungmu gimbap</li>
+                            <li>Bibim naengmyeon</li>
+                            <li>Aguk-jjim</li>
+                        </ul>
+                    </div>
+                    <div class="region">
+                        <h3>Jeju</h3>
+                        <ul>
+                            <li>Heukdwaeji</li>
+                            <li>Jeju bingtteok</li>
+                            <li>Galchi-jorim</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="platos-tipicos" aria-labelledby="titulo-platos-tipicos">
+            <h2 id="titulo-platos-tipicos">Typical Dishes</h2>
+            <p class="platos-subtitulo">Discover Korea's main typical dishes here</p>
+
+            <div class="lista-platos">
+                <article class="plato">
+                    <div class="plato-encabezado">
+                        <img src="images/kimchi.webp" alt="Traditional Korean kimchi on a plate">
+                        <h3>Kimchi<br>(Fermented vegetables)</h3>
+                    </div>
+                    <div class="plato-detalle">
+                        <p>A fermented dish made mainly from napa cabbage and radish, seasoned with garlic, ginger, scallions and gochugaru (Korean chili powder). It accompanies almost every Korean meal.</p>
+                        <ul>
+                            <li>Spice level: Medium–high</li>
+                            <li>How it's eaten: As a side dish</li>
+                            <li>Ingredients: Napa cabbage, radish, garlic, gochugaru</li>
+                            <li>Type: Fermented</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="plato">
+                    <div class="plato-encabezado">
+                        <img src="images/bibimbap.webp" alt="Bibimbap served in a bowl with vegetables, egg and rice">
+                        <h3>Bibimbap<br>(Mixed rice)</h3>
+                    </div>
+                    <div class="plato-detalle">
+                        <p>One of the most recognized Korean dishes. It consists of rice topped with different vegetables, meat and egg, usually with gochujang for flavor and spice. An important feature is that the ingredients are mixed together before eating.</p>
+                        <ul>
+                            <li>Spice level: Mild–medium</li>
+                            <li>How it's eaten: Mixing all the ingredients</li>
+                            <li>Ingredients: Rice, vegetables, egg, meat and gochujang</li>
+                            <li>Type: Traditional dish</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="plato">
+                    <div class="plato-encabezado">
+                        <img src="images/bulgogi.webp" alt="Bulgogi, marinated grilled beef">
+                        <h3>Bulgogi<br>(Marinated grilled beef)</h3>
+                    </div>
+                    <div class="plato-detalle">
+                        <p>Beef marinated in a mixture of soy sauce, sugar, garlic and sesame oil, then grilled or pan-fried. Its flavor is sweet and savory, very popular both in Korea and abroad.</p>
+                        <ul>
+                            <li>Spice level: None</li>
+                            <li>How it's eaten: Grilled, with rice</li>
+                            <li>Ingredients: Beef, soy sauce, garlic, sesame</li>
+                            <li>Type: Marinated grilled dish</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    </main>
+    <footer class="pie-pagina">
+        <div class="pie-contenido">
+            <nav class="pie-enlaces" aria-label="Footer links">
+                <ul>
+                    <li><a href="#inicio">Home</a></li>
+                    <li><a href="#explora-corea">Explore Korea</a></li>
+                    <li><a href="#platos-tipicos">Typical Dishes</a></li>
+                    <li><a href="#">Street Food</a></li>
+                    <li><a href="#">Top Restaurants</a></li>
+                </ul>
+            </nav>
+            <div class="pie-legal">
+                <p class="pie-titulo">Social media</p>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms and Conditions</a></li>
+                </ul>
+            </div>
+            <p class="pie-nombre">Korea on a Plate</p>
+        </div>
+    </footer>
+    <script src="js/carrusel.js"></script>
+    <script src="js/idioma.js"></script>
+    <script src="js/saludo.js"></script>
+</body>
+</html>
